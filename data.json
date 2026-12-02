@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -182,7 +182,7 @@
     {
       "id": "glassyard-commons",
       "name": "Glassyard Commons",
-      "neighborhood": "South Park / southeast West Seattle",
+      "neighborhood": "South Park / Highland Park (West Seattle)",
       "address": "7200 2nd Ave SW",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
@@ -193,20 +193,29 @@
         "rv": 72
       },
       "status": "construction",
-      "program": "accelerated",
-      "program_note": "In development before Wilson took office. Her Nov. 3 executive order directs 2026 funding to speed its opening.",
+      "program": "initiative",
+      "program_note": "In a Dec. 1 interview the mayor named Glassyard Commons among the openings under her shelter acceleration initiative. The city's Human Services Department funds it with a $3.3 million annual contract.",
       "dates": {
         "announced": "2026-01-27",
         "opened": null,
         "closed": null,
-        "expected": "2026-11-30",
-        "construction": "2026-09-10"
+        "expected": "2026-12-31",
+        "construction": "2026-09-10",
+        "expected_label": "a little bit later in December"
       },
-      "notes": "Serves about 140 people. The city expects it to open at the end of November; LIHI had earlier said mid-November. Wilson says Seattle has gone more than a year and a half without an operating RV safe lot.",
+      "notes": "RV safe lot with 20 tiny houses on state-owned land leased to LIHI. The mayor and city had said it would open by the end of November. On Dec. 1 the mayor said it would open a little later in December. LIHI's earlier targets were the World Cup, then mid-November.",
       "sources": [
         {
-          "title": "Mayor Wilson vetoes controversial RV permit bill, pivoting to executive strategy and safe lot expansion (Westside Seattle)",
+          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
+          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
+        },
+        {
+          "title": "Mayor Wilson vetoes controversial RV permit bill, pivoting to executive strategy and safe lot expansion - West Seattle Herald",
           "url": "https://www.westsideseattle.com/robinson-papers/2026/11/03/mayor-wilson-vetoes-controversial-rv-permit-bill-pivoting-executive"
+        },
+        {
+          "title": "LIHI breaks ground on Glassyard Commons - West Seattle Herald",
+          "url": "https://www.westsideseattle.com/west-seattle-herald/2026/09/11/lihi-breaks-ground-glassyard-commons-provide-safe-parking-tiny"
         },
         {
           "title": "Seattle mayor orders new work group after vetoing RV camping bill (The Center Square)",
@@ -274,7 +283,7 @@
       "name": "Westside Neighbors Shelter",
       "neighborhood": "West Seattle (The Triangle)",
       "address": "3618 SW Alaska St",
-      "operator": "Westside Neighbors Shelter board, with staffing and guidance from SHARE/WHEEL; building owned through the West Seattle Veterans Center",
+      "operator": "Westside Neighbors Network",
       "units": {
         "shelter": 25,
         "pallet": 0,
@@ -282,20 +291,24 @@
         "emergency_housing": 0,
         "rv": 0
       },
-      "status": "announced",
+      "status": "open",
       "program": "other",
-      "program_note": "Privately owned, volunteer-run cold-weather shelter. It is not described as part of the mayor's shelter acceleration effort.",
+      "program_note": "Seasonal overnight shelter run by a nonprofit and financed almost entirely through private donations. No city claim of credit found.",
       "dates": {
         "announced": "2026-11-23",
-        "opened": null,
+        "opened": "2026-12-01",
         "closed": null,
         "expected": "2026-12-01",
         "construction": null
       },
-      "notes": "The shelter has been closed since June 2026. The board says it will reopen December 1 with 25 people overnight to start, fewer than half the number served before. It plans to see how that goes before increasing the number. SHARE/WHEEL will provide staffing and guidance under a three-way agreement with the shelter board and the building owner. The board says case management will be active in the shelter. The shelter before the closure had room for about 35 people per night.",
+      "notes": "Reopened Dec. 1, 2026 after being closed since June. It is open 7:30 p.m. to 7:30 a.m. and is intended to run through the end of March. It starts with 25 overnight guests, less than half its previous capacity. Shelter leaders plan to see how the reopening goes before deciding whether to add beds. Case management is on site, and the shelter operates under a three-way agreement with the West Seattle Veterans Center, which owns the building.",
       "sources": [
         {
-          "title": "FOLLOWUP: Westside Neighbors Shelter to reopen, with changes (West Seattle Blog)",
+          "title": "West Seattle shelter reopens with 25 beds, case management and new oversight - KOMO",
+          "url": "https://komonews.com/news/local/west-seattle-shelter-reopens-with-fewer-beds-and-new-oversight-following-complaints-veterans-center-junction"
+        },
+        {
+          "title": "FOLLOWUP: Westside Neighbors Shelter to reopen, with changes - West Seattle Blog",
           "url": "https://westseattleblog.com/2026/11/followup-westside-neighbors-shelter-to-reopen-with-changes/"
         },
         {
@@ -464,25 +477,25 @@
     {
       "id": "p-960-2027",
       "made": "2026-09-14",
-      "made_label": "September 2026",
+      "made_label": "Shelter action plan, Sept. 14, 2026",
       "text": "About 960 new shelter beds by the end of 2027, serving roughly 1,750 people a year, for about $37M and with no new revenue.",
       "target": {
         "units": 960,
         "by": "2027-12-31"
       },
       "status": "in_progress",
-      "status_note": "Depends on the City Council approving the 2027–28 budget. As of September, locations were named for 4 of 11 planned projects.",
+      "status_note": "The council's adopted budget keeps the $37 million. In a Dec. 1 interview the mayor said the city is on track with the announced timeline for 960 new units by the end of next year.",
       "sources": [
         {
-          "title": "Real Change: 960 beds under new plan",
-          "url": "https://www.realchangenews.org/news/2026/09/23/mayor-wilson-scales-back-shelter-goal-aiming-960-beds-under-new-plan"
+          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
+          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
         },
         {
-          "title": "Capitol Hill Seattle: Eight sites slated for 2027",
-          "url": "https://www.capitolhillseattle.com/2026/10/wilson-plan-shifts-seattles-encampment-strategy-to-prioritize-sidewalks-parks-and-shelter/"
+          "title": "Seattle City Council approves $9.1B budget for 2027 - Axios Seattle",
+          "url": "https://www.axios.com/local/seattle/2026/11/23/seattle-city-council-2027-budget-approved-spending"
         }
       ],
-      "short": "960 by end of 2027",
+      "short": "960 beds by end 2027",
       "headline": "960 beds by the end of 2027"
     },
     {
@@ -524,23 +537,23 @@
     {
       "id": "p-two-safe-lots",
       "made": "2026-11-03",
-      "made_label": "Nov. 3, 2026",
+      "made_label": "Executive order and veto message, Nov. 3, 2026",
       "text": "Open two RV safe lots serving 182 vehicle residents: Glassyard Commons at the end of November 2026 and a second lot in 2027.",
-      "short": "2 RV safe lots",
+      "short": "Two RV safe lots",
       "status": "in_progress",
-      "status_note": "Glassyard Commons is under construction. The second lot has no site or date yet.",
+      "status_note": "Glassyard Commons had not opened by Nov. 30. On Dec. 1 the mayor said it would open \"a little bit later in December.\" The council's adopted budget funds a second RV safe lot, which the city has said would open in 2027.",
       "sources": [
         {
-          "title": "Seattle mayor orders new work group after vetoing RV camping bill (The Center Square)",
-          "url": "https://www.thecentersquare.com/washington/article_a0469544-5db2-4aa8-98d3-15c536167264.html"
+          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
+          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
         },
         {
-          "title": "Mayor Wilson vetoes controversial RV permit bill, pivoting to executive strategy (Westside Seattle)",
+          "title": "Seattle City Council approves $9.1B budget for 2027 - Axios Seattle",
+          "url": "https://www.axios.com/local/seattle/2026/11/23/seattle-city-council-2027-budget-approved-spending"
+        },
+        {
+          "title": "Mayor Wilson vetoes controversial RV permit bill, pivoting to executive strategy and safe lot expansion - West Seattle Herald",
           "url": "https://www.westsideseattle.com/robinson-papers/2026/11/03/mayor-wilson-vetoes-controversial-rv-permit-bill-pivoting-executive"
-        },
-        {
-          "title": "Seattle Mayor Wilson vetoes RV permit bill due to 'efficacy concerns' (KOMO)",
-          "url": "https://komonews.com/news/local/seattle-mayor-wilson-vetoes-rv-permit-bill-due-to-efficacy-concerns-signs-4-others-homeless-camping-shelter-reosuces-budget-funding-council-safety-violence-drug-use-neighborhood"
         }
       ],
       "headline": "Open two RV safe lots"
@@ -1223,6 +1236,38 @@
         {
           "title": "Seattle City Council approves $9.1B budget for 2027 - Axios Seattle",
           "url": "https://axios.com/local/seattle/2026/11/23/seattle-city-council-2027-budget-approved-spending"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-westside-neighbors-reopened",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "type": "site",
+      "site": "westside-neighbors-shelter",
+      "title": "Westside Neighbors Shelter reopens with 25 overnight beds",
+      "short": "Westside Neighbors opens",
+      "detail": "The West Seattle shelter at 3618 SW Alaska St reopened Dec. 1 after being closed since June. It starts with 25 overnight guests, less than half its previous capacity, and is intended to run through the end of March.",
+      "sources": [
+        {
+          "title": "West Seattle shelter reopens with 25 beds, case management and new oversight - KOMO",
+          "url": "https://komonews.com/news/local/west-seattle-shelter-reopens-with-fewer-beds-and-new-oversight-following-complaints-veterans-center-junction"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-glassyard-december",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "type": "site",
+      "site": "glassyard-commons",
+      "title": "Mayor says Glassyard Commons will open later in December",
+      "short": "Glassyard: later Dec.",
+      "detail": "The city had said Glassyard Commons would open by the end of November. In an interview published Dec. 1, Mayor Wilson said it would open \"a little bit later in December.\" No specific date was given.",
+      "sources": [
+        {
+          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
+          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
         }
       ]
     }
