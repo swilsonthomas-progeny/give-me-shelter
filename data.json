@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -281,9 +281,9 @@
     {
       "id": "westside-neighbors-shelter",
       "name": "Westside Neighbors Shelter",
-      "neighborhood": "West Seattle (The Triangle)",
+      "neighborhood": "West Seattle",
       "address": "3618 SW Alaska St",
-      "operator": "Westside Neighbors Network",
+      "operator": "Westside Neighbors Network, with staffing and operational guidance from SHARE/WHEEL",
       "units": {
         "shelter": 25,
         "pallet": 0,
@@ -293,7 +293,7 @@
       },
       "status": "open",
       "program": "other",
-      "program_note": "Seasonal overnight shelter run by a nonprofit and financed almost entirely through private donations. No city claim of credit found.",
+      "program_note": "A nonprofit cold-weather shelter financed almost entirely through private donations. No city or mayor's-office program is cited as a source of funding.",
       "dates": {
         "announced": "2026-11-23",
         "opened": "2026-12-01",
@@ -301,10 +301,10 @@
         "expected": "2026-12-01",
         "construction": null
       },
-      "notes": "Reopened Dec. 1, 2026 after being closed since June. It is open 7:30 p.m. to 7:30 a.m. and is intended to run through the end of March. It starts with 25 overnight guests, less than half its previous capacity. Shelter leaders plan to see how the reopening goes before deciding whether to add beds. Case management is on site, and the shelter operates under a three-way agreement with the West Seattle Veterans Center, which owns the building.",
+      "notes": "Reopened Dec. 1 at the West Seattle Veterans Center with 25 overnight guests, less than half its previous capacity. Hours are 7:30 p.m. to 7:30 a.m. It is intended as seasonal shelter through the end of March. Operators say they will assess how the reopening goes before deciding whether to add beds. Case management and a good neighbor agreement are part of the new operating plan.",
       "sources": [
         {
-          "title": "West Seattle shelter reopens with 25 beds, case management and new oversight - KOMO",
+          "title": "West Seattle shelter reopens with fewer beds and new oversight following complaints - KOMO",
           "url": "https://komonews.com/news/local/west-seattle-shelter-reopens-with-fewer-beds-and-new-oversight-following-complaints-veterans-center-junction"
         },
         {
@@ -582,6 +582,22 @@
       ],
       "by": "2027-01-02",
       "headline": "RV work group to report within 60 days"
+    },
+    {
+      "id": "p-shelter-every-district",
+      "made": "2026-12-02",
+      "made_label": "Dec. 2, 2026",
+      "text": "Open a new shelter in every Seattle City Council district. HSD described this as a goal the city is working toward.",
+      "short": "Shelter per district",
+      "headline": "A new shelter in every council district",
+      "status": "in_progress",
+      "status_note": "Stated by HSD deputy director Chris Klaeysen at a KCRHA meeting. No target date or unit count was given. The city says it is looking at four or five neighborhoods for the next phase and expects to announce details early next year.",
+      "sources": [
+        {
+          "title": "Seattle aims to add 960 shelter beds by 2027, with a goal of opening a shelter in every council district - KING 5",
+          "url": "https://www.king5.com/article/news/community/seattle-aims-to-add-960-shelter-beds-by-2027-with-a-goal-of-opening-a-shelter-in-every-council-district/281-7588b3fa-c2ba-4175-afa8-8da98e5a76c9"
+        }
+      ]
     }
   ],
   "events": [
@@ -1270,6 +1286,25 @@
           "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
         }
       ]
+    },
+    {
+      "id": "e-2026-district-shelter-goal",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "type": "goal",
+      "title": "City sets goal of a new shelter in every council district",
+      "short": "Shelter per district goal",
+      "detail": "At a KCRHA meeting on Dec. 2, HSD deputy director Chris Klaeysen said a new goal is to get a new shelter in every City Council district, and that finding locations is difficult. City officials repeated the estimate of about 960 beds by the end of 2027. The city is looking at four or five neighborhoods for the next phase and expects to announce details early next year. HSD also expects to take on more than 100 contracts now managed by KCRHA. Officials said the city did not rebid those contracts for 2027, to avoid disrupting services during the transition.",
+      "sources": [
+        {
+          "title": "Seattle aims to add 960 shelter beds by 2027, with a goal of opening a shelter in every council district - KING 5",
+          "url": "https://www.king5.com/article/news/community/seattle-aims-to-add-960-shelter-beds-by-2027-with-a-goal-of-opening-a-shelter-in-every-council-district/281-7588b3fa-c2ba-4175-afa8-8da98e5a76c9"
+        },
+        {
+          "title": "Seattle aims to add 960 shelter beds by 2027, with a goal of opening a shelter in every council district - Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/seattle-aims-add-960-shelter-031315022.html"
+        }
+      ]
     }
   ],
   "city_counts": [
@@ -1357,6 +1392,18 @@
         {
           "title": "Seattle mayor announces executive order on RVs following permit program veto (KING 5)",
           "url": "https://www.king5.com/article/news/politics/seattle-mayor-vetoes-permit-program-living-in-rv-new-executive-order/281-0cfbb121-72ce-49d3-84aa-1a593319f9ee"
+        }
+      ]
+    },
+    {
+      "id": "u-next-phase-neighborhoods",
+      "title": "Next phase of new shelters in four or five neighborhoods",
+      "timing": "Details expected early 2027",
+      "detail": "HSD says it is looking at four or five neighborhoods for the next phase of shelter expansion and expects to announce more details early next year. No locations or unit counts have been given.",
+      "sources": [
+        {
+          "title": "Seattle aims to add 960 shelter beds by 2027, with a goal of opening a shelter in every council district - KING 5",
+          "url": "https://www.king5.com/article/news/community/seattle-aims-to-add-960-shelter-beds-by-2027-with-a-goal-of-opening-a-shelter-in-every-council-district/281-7588b3fa-c2ba-4175-afa8-8da98e5a76c9"
         }
       ]
     }
