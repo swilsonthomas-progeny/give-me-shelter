@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1303,6 +1303,25 @@
         {
           "title": "Seattle aims to add 960 shelter beds by 2027, with a goal of opening a shelter in every council district - Yahoo",
           "url": "https://www.yahoo.com/news/us/articles/seattle-aims-add-960-shelter-031315022.html"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-cal-anderson-pause",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "Mayor says encampment removals at Cal Anderson Park are paused",
+      "short": "Cal Anderson pause",
+      "detail": "In an interview with PubliCola published Dec. 1, Mayor Wilson said the city is \"in a pause\" on encampment removals at Cal Anderson Park until it works out whether it has a better strategy. No end date was given. She said her team is working with the Human Services Department on other options. Reports differ on whether the pause covers only Cal Anderson Park or other sites too.",
+      "sources": [
+        {
+          "title": "Seattle Mayor Katie Wilson pauses homeless encampment sweeps at park - Fox News",
+          "url": "https://www.foxnews.com/politics/seattle-mayor-halts-park-homeless-sweeps-amid-pushback-trauma-transgender-campers"
+        },
+        {
+          "title": "Seattle Pauses Cal Anderson Park Encampment Sweeps - Wisevoter",
+          "url": "https://wisevoter.com/world/us/wa/seattle/2026/12/04/seattle-pauses-cal-anderson-park-encampment-sweeps"
         }
       ]
     }
