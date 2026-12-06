@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1322,6 +1322,25 @@
         {
           "title": "Seattle Pauses Cal Anderson Park Encampment Sweeps - Wisevoter",
           "url": "https://wisevoter.com/world/us/wa/seattle/2026/12/04/seattle-pauses-cal-anderson-park-encampment-sweeps"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-kcrha-ceo-budget-delay",
+      "date": "2026-12-04",
+      "date_precision": "day",
+      "type": "context",
+      "title": "KCRHA board confirms new CEO and postpones its budget vote to January",
+      "short": "KCRHA budget delayed",
+      "detail": "On Dec. 4 the KCRHA governing board voted unanimously to confirm Mark Ellerbrook, a top aide to Mayor Wilson, as the agency's next chief executive. The board then postponed a vote on a $47.8 million budget. About $28.6 million of that budget is federal HUD money that KCRHA does not yet know it will receive. King County Executive Girmay Zahilay asked for the delay until January so the new CEO has time to review the proposal. KCRHA staff said it could be months before HUD announces awards. The reports do not say which shelter beds or programs would be affected.",
+      "sources": [
+        {
+          "title": "KCRHA punts $47.8M budget vote as 60% of funding 'remains uncertain' (The Center Square via Yahoo)",
+          "url": "https://www.yahoo.com/news/us/articles/kcrha-punts-47-8m-budget-010000759.html"
+        },
+        {
+          "title": "KCRHA punts $47.8M budget vote as 60% of funding 'remains uncertain' (Brushwood Media Network)",
+          "url": "https://www.brushwoodmedianetwork.com/washington/news-washington/kcrha-punts-47-8m-budget-vote-as-60-of-funding-remains-uncertain/"
         }
       ]
     }
