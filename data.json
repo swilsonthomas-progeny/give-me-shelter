@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -182,7 +182,7 @@
     {
       "id": "glassyard-commons",
       "name": "Glassyard Commons",
-      "neighborhood": "South Park / Highland Park (West Seattle)",
+      "neighborhood": "South Park / Highland Park (southeast West Seattle)",
       "address": "7200 2nd Ave SW",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
@@ -193,18 +193,25 @@
         "rv": 72
       },
       "status": "construction",
-      "program": "initiative",
-      "program_note": "In a Dec. 1 interview the mayor named Glassyard Commons among the openings under her shelter acceleration initiative. The city's Human Services Department funds it with a $3.3 million annual contract.",
+      "program": "other",
+      "program_note": "LIHI announced the site in January 2026 on state-owned land. The mayor's executive order directed the Human Services Department to put 2026 funding toward it.",
       "dates": {
         "announced": "2026-01-27",
         "opened": null,
         "closed": null,
-        "expected": "2026-12-31",
-        "construction": "2026-09-10",
-        "expected_label": "a little bit later in December"
+        "expected": "2026-12-17",
+        "construction": "2026-09-10"
       },
-      "notes": "RV safe lot with 20 tiny houses on state-owned land leased to LIHI. The mayor and city had said it would open by the end of November. On Dec. 1 the mayor said it would open a little later in December. LIHI's earlier targets were the World Cup, then mid-November.",
+      "notes": "LIHI has scheduled the official grand-opening ceremony for December 17 at 10 am, with site tours at 9:30 am. The mayor is expected to attend. The site was earlier expected to open in November. It has 72 RV spaces and 20 tiny houses on land owned by the Washington State Department of Transportation.",
       "sources": [
+        {
+          "title": "Grand opening date set for Glassyard Commons tiny-house and RV site in West Seattle - West Seattle Blog",
+          "url": "https://westseattleblog.com/2026/12/grand-opening-date-set-for-glassyard-commons-tiny-house-and-rv-site-in-west-seattle/"
+        },
+        {
+          "title": "Seattle mayor halts encampment sweeps after harassment claims - FOX 13",
+          "url": "https://fox13seattle.com/news/seattle-mayor-halts-cal-anderson-encampment-sweeps"
+        },
         {
           "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
           "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
@@ -1341,6 +1348,29 @@
         {
           "title": "KCRHA punts $47.8M budget vote as 60% of funding 'remains uncertain' (Brushwood Media Network)",
           "url": "https://www.brushwoodmedianetwork.com/washington/news-washington/kcrha-punts-47-8m-budget-vote-as-60-of-funding-remains-uncertain/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-budget-signed",
+      "date": "2026-12-05",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "Mayor signs 2027–28 budget",
+      "short": "Mayor signs budget",
+      "detail": "Mayor Wilson signed the council-adopted 2027–28 budget. The adopted budget keeps $37 million for nearly 1,000 additional shelter beds by the end of 2027 and funds a second RV safe lot.",
+      "sources": [
+        {
+          "title": "Seattle budget adds 66 officer positions, boosts SPD funding by $70 million - KOMO",
+          "url": "https://komonews.com/newsletter-daily/seattle-budget-funds-66-more-police-officer-positions-mayor-katie-wilson-funds-the-police-how-much-money-are-police-making-new-chief-crime-in-seattle-dv-911-calls"
+        },
+        {
+          "title": "Wilson Signs Budget Adding 66 Police Officers - Wisevoter",
+          "url": "https://wisevoter.com/world/us/wa/seattle/2026/12/05/seattle-budget-adds-66-police-officers"
+        },
+        {
+          "title": "Seattle City Council approves $9.1B budget for 2027 - Axios Seattle",
+          "url": "https://www.axios.com/local/seattle/2026/11/23/seattle-city-council-2027-budget-approved-spending"
         }
       ]
     }
