@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -182,7 +182,7 @@
     {
       "id": "glassyard-commons",
       "name": "Glassyard Commons",
-      "neighborhood": "South Park / Highland Park (southeast West Seattle)",
+      "neighborhood": "Southeast West Seattle / South Park",
       "address": "7200 2nd Ave SW",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
@@ -193,8 +193,8 @@
         "rv": 72
       },
       "status": "construction",
-      "program": "other",
-      "program_note": "LIHI announced the site in January 2026 on state-owned land. The mayor's executive order directed the Human Services Department to put 2026 funding toward it.",
+      "program": "accelerated",
+      "program_note": "The site was already in development before Mayor Wilson took office. In January the mayor's office said it was looking at speeding permit approvals for projects like the West Seattle RV safe parking program. The mayor's shelter acceleration materials include it among the two RV safe lots.",
       "dates": {
         "announced": "2026-01-27",
         "opened": null,
@@ -202,27 +202,31 @@
         "expected": "2026-12-17",
         "construction": "2026-09-10"
       },
-      "notes": "LIHI has scheduled the official grand-opening ceremony for December 17 at 10 am, with site tours at 9:30 am. The mayor is expected to attend. The site was earlier expected to open in November. It has 72 RV spaces and 20 tiny houses on land owned by the Washington State Department of Transportation.",
+      "notes": "LIHI has announced a grand-opening ceremony for Dec. 17 at 10 a.m., with site tours at 9:30 a.m. The mayor is expected to attend. The site was earlier expected to open in mid- to late November. It will have 72 RV spaces and 20 tiny houses on WSDOT-owned land, and LIHI says it will serve about 140 people. Move-in dates for residents have not been announced.",
       "sources": [
         {
-          "title": "Grand opening date set for Glassyard Commons tiny-house and RV site in West Seattle - West Seattle Blog",
+          "title": "Grand opening date set for Glassyard Commons tiny-house and RV site in West Seattle (West Seattle Blog)",
           "url": "https://westseattleblog.com/2026/12/grand-opening-date-set-for-glassyard-commons-tiny-house-and-rv-site-in-west-seattle/"
+        },
+        {
+          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" (PubliCola)",
+          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
+        },
+        {
+          "title": "LIHI breaks ground on Glassyard Commons (West Seattle Herald)",
+          "url": "https://www.westsideseattle.com/west-seattle-herald/2026/09/11/lihi-breaks-ground-glassyard-commons-provide-safe-parking-tiny"
+        },
+        {
+          "title": "Combined RV safe lot, tiny-house village considered for West Seattle site (KOMO)",
+          "url": "https://komonews.com/news/local/combined-rv-safe-lot-tiny-house-village-considered-for-west-seattle-site-mayor-katie-wilson-homeless-transient-property"
         },
         {
           "title": "Seattle mayor halts encampment sweeps after harassment claims - FOX 13",
           "url": "https://fox13seattle.com/news/seattle-mayor-halts-cal-anderson-encampment-sweeps"
         },
         {
-          "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" - PubliCola",
-          "url": "https://publicola.com/2026/12/01/mayor-katie-wilson-my-politics-havent-changed/"
-        },
-        {
           "title": "Mayor Wilson vetoes controversial RV permit bill, pivoting to executive strategy and safe lot expansion - West Seattle Herald",
           "url": "https://www.westsideseattle.com/robinson-papers/2026/11/03/mayor-wilson-vetoes-controversial-rv-permit-bill-pivoting-executive"
-        },
-        {
-          "title": "LIHI breaks ground on Glassyard Commons - West Seattle Herald",
-          "url": "https://www.westsideseattle.com/west-seattle-herald/2026/09/11/lihi-breaks-ground-glassyard-commons-provide-safe-parking-tiny"
         },
         {
           "title": "Seattle mayor orders new work group after vetoing RV camping bill (The Center Square)",
@@ -1371,6 +1375,37 @@
         {
           "title": "Seattle City Council approves $9.1B budget for 2027 - Axios Seattle",
           "url": "https://www.axios.com/local/seattle/2026/11/23/seattle-city-council-2027-budget-approved-spending"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-glassyard-grand-opening-date",
+      "date": "2026-12-07",
+      "date_precision": "day",
+      "type": "site",
+      "site": "glassyard-commons",
+      "title": "Glassyard Commons grand opening set for Dec. 17",
+      "short": "Glassyard opening Dec 17",
+      "detail": "LIHI announced, through Councilmember Rob Saka's office, a grand-opening ceremony for Glassyard Commons on Dec. 17 at 10 a.m., with site tours at 9:30 a.m. The mayor is expected to attend. The site, with 72 RV spaces and 20 tiny houses, was earlier expected to open in November.",
+      "sources": [
+        {
+          "title": "Grand opening date set for Glassyard Commons tiny-house and RV site in West Seattle (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/grand-opening-date-set-for-glassyard-commons-tiny-house-and-rv-site-in-west-seattle/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-cal-anderson-resume",
+      "date": "2026-12-08",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "Mayor's office says Cal Anderson removals will resume soon",
+      "short": "Cal Anderson to resume",
+      "detail": "The mayor's office said it temporarily paused encampment removals at Cal Anderson Park and plans to resume them soon. It said it is working with service providers and community organizations to connect people sleeping in the park to available shelter and other services. No resumption date was given.",
+      "sources": [
+        {
+          "title": "Wilson says enforcement will resume 'soon' after brief pause on Cal Anderson sweeps large and small (Capitol Hill Seattle Blog)",
+          "url": "https://www.capitolhillseattle.com/2026/12/wilson-says-enforcement-will-resume-soon-after-brief-pause-on-cal-anderson-sweeps-large-and-small/"
         }
       ]
     }
