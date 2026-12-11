@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1403,6 +1403,25 @@
       "short": "Cal Anderson to resume",
       "detail": "The mayor's office said it temporarily paused encampment removals at Cal Anderson Park and plans to resume them soon. It said it is working with service providers and community organizations to connect people sleeping in the park to available shelter and other services. No resumption date was given.",
       "sources": [
+        {
+          "title": "Wilson says enforcement will resume 'soon' after brief pause on Cal Anderson sweeps large and small (Capitol Hill Seattle Blog)",
+          "url": "https://www.capitolhillseattle.com/2026/12/wilson-says-enforcement-will-resume-soon-after-brief-pause-on-cal-anderson-sweeps-large-and-small/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-cal-anderson-resume-next-week",
+      "date": "2026-12-11",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "Cal Anderson Park removals expected to resume next week",
+      "short": "Cal Anderson resumes",
+      "detail": "After a weeklong pause ordered by the mayor, encampment removals at Cal Anderson Park are expected to resume next week. The mayor's office said it is working with service providers and community organizations to guide people sleeping in the park into available shelter before removals restart. Mayor Wilson told KOMO the city is accelerating shelter options that will be offered to people living at the park. No specific date has been published.",
+      "sources": [
+        {
+          "title": "City to resume encampment sweeps at Cal Anderson Park after claims of intimidation, bias (KOMO)",
+          "url": "https://komonews.com/news/local/city-to-resume-encampment-sweeps-at-cal-anderson-park-after-claims-of-intimidation-bias"
+        },
         {
           "title": "Wilson says enforcement will resume 'soon' after brief pause on Cal Anderson sweeps large and small (Capitol Hill Seattle Blog)",
           "url": "https://www.capitolhillseattle.com/2026/12/wilson-says-enforcement-will-resume-soon-after-brief-pause-on-cal-anderson-sweeps-large-and-small/"
