@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1425,6 +1425,25 @@
         {
           "title": "Wilson says enforcement will resume 'soon' after brief pause on Cal Anderson sweeps large and small (Capitol Hill Seattle Blog)",
           "url": "https://www.capitolhillseattle.com/2026/12/wilson-says-enforcement-will-resume-soon-after-brief-pause-on-cal-anderson-sweeps-large-and-small/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-auditor-kcrha-closure",
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "type": "context",
+      "title": "State Auditor calls for closing the King County Regional Homelessness Authority",
+      "short": "Auditor urges KCRHA end",
+      "detail": "State Auditor Pat McCarthy wrote in a Seattle Times opinion piece that the King County Regional Homelessness Authority (KCRHA) should be closed completely. She cited inaccurate financial reports, large negative cash balances and a delayed audit. Her recommendation is not binding, and KCRHA says its future is for its board to decide. KCRHA says it does not dispute the financial findings and that it continues to provide services.",
+      "sources": [
+        {
+          "title": "Washington auditor calls for shutting down King County homelessness authority - MyNorthwest.com",
+          "url": "https://mynorthwest.com/mynorthwest-politics/auditor-kcrha/4310181"
+        },
+        {
+          "title": "Washington State Auditor Calls for Shutting Down King County Regional Homelessness Authority",
+          "url": "https://gsmglobalnews.com/article/d20261210-sub11522-wakcrha1.html"
         }
       ]
     }
