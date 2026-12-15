@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1444,6 +1444,40 @@
         {
           "title": "Washington State Auditor Calls for Shutting Down King County Regional Homelessness Authority",
           "url": "https://gsmglobalnews.com/article/d20261210-sub11522-wakcrha1.html"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-shelter-roster-announced",
+      "date": "2026-12-14",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "HSD publishes Shelter Expansion Roster of qualified organizations",
+      "short": "Shelter roster published",
+      "detail": "The Human Services Department published the list of organizations that qualified through its Request for Qualifications for emergency shelter development, shelter operations, and behavioral health care at shelters. No funds were awarded through the process. HSD says it expects to release up to five Invitations to Apply in 2027 to organizations on the roster as shelter sites become available. The Request for Qualifications is to be re-released in January 2027 and periodically after that.",
+      "sources": [
+        {
+          "title": "Shelter Expansion Update: Qualified Organizations Identified to Accelerate Shelter Development and Operations (Seattle Human Interests)",
+          "url": "https://humaninterests.seattle.gov/2026/12/14/shelter-expansion-update-qualified-organizations-identified-to-accelerate-shelter-development-and-operations/"
+        },
+        {
+          "title": "Shelter Expansion Update (NewsBreak repost)",
+          "url": "https://www.newsbreak.com/news/5069972081722-shelter-expansion-update-qualified-organizations-identified-to-accelerate-shelter-development-and-operations"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-uw-unsheltered-report",
+      "date": "2026-12-14",
+      "date_precision": "day",
+      "type": "context",
+      "title": "UW report on unsheltered homelessness estimates 10,765 people homeless in Seattle",
+      "short": "UW report: 10,765 homeless",
+      "detail": "A University of Washington report prepared with KCRHA estimates 10,765 people are homeless in Seattle. Seattle's total was largely flat between 2024 and 2026, while King County overall rose 9%. The Seattle Times reports that the share of Seattle's homeless population sleeping outside grew as the city lost beds.",
+      "sources": [
+        {
+          "title": "Seattle homelessness grew at slower rate than county, report finds (Seattle Times)",
+          "url": "https://www.seattletimes.com/seattle-news/homeless/seattle-homelessness-grew-at-slower-rate-than-county-report-finds/"
         }
       ]
     }
