@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -182,7 +182,7 @@
     {
       "id": "glassyard-commons",
       "name": "Glassyard Commons",
-      "neighborhood": "Southeast West Seattle / South Park",
+      "neighborhood": "Highland Park / southeast West Seattle",
       "address": "7200 2nd Ave SW",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
@@ -192,21 +192,33 @@
         "emergency_housing": 0,
         "rv": 72
       },
-      "status": "construction",
-      "program": "accelerated",
-      "program_note": "The site was already in development before Mayor Wilson took office. In January the mayor's office said it was looking at speeding permit approvals for projects like the West Seattle RV safe parking program. The mayor's shelter acceleration materials include it among the two RV safe lots.",
+      "status": "open",
+      "program": "other",
+      "program_note": "LIHI operates the site on state transportation department land under a city Human Services Department contract of about $3.3 million a year. The sources reviewed do not say it is part of the shelter acceleration effort.",
       "dates": {
         "announced": "2026-01-27",
-        "opened": null,
+        "opened": "2026-12-15",
         "closed": null,
         "expected": "2026-12-17",
-        "construction": "2026-09-10"
+        "construction": "2026-07-28"
       },
-      "notes": "LIHI has announced a grand-opening ceremony for Dec. 17 at 10 a.m., with site tours at 9:30 a.m. The mayor is expected to attend. The site was earlier expected to open in mid- to late November. It will have 72 RV spaces and 20 tiny houses on WSDOT-owned land, and LIHI says it will serve about 140 people. Move-in dates for residents have not been announced.",
+      "notes": "First residents moved in on Dec. 15: three RVs had arrived and one tiny house was occupied that afternoon. LIHI says it expects to add about three residents a day, three days a week. The official grand opening and ribbon-cutting is Dec. 17 at 10 a.m., with tours at 9:30 a.m.; the mayor is expected to attend. The site was first targeted for before the June World Cup matches, then for mid-November. It is expected to serve about 140 people. LIHI said priority goes to vehicle residents from District 1 (West Seattle, South Park, part of south downtown). Staffing includes three case managers, one senior operations manager, one operations manager, and two shelter monitors per shift.",
       "sources": [
+        {
+          "title": "PHOTOS: See West Seattle's new tiny-home village and RV lot Glassyard Commons, two days before grand opening (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/photos-see-west-seattles-new-tiny-home-village-and-rv-lot-glassyard-commons-two-days-before-grand-opening/"
+        },
         {
           "title": "Grand opening date set for Glassyard Commons tiny-house and RV site in West Seattle (West Seattle Blog)",
           "url": "https://westseattleblog.com/2026/12/grand-opening-date-set-for-glassyard-commons-tiny-house-and-rv-site-in-west-seattle/"
+        },
+        {
+          "title": "VIDEO, PHOTOS: Ceremonial groundbreaking for West Seattle RV/tiny-house site Glassyard Commons (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/09/video-photos-ceremonial-groundbreaking-for-west-seattle-rv-tiny-house-site-glassyard-commons/"
+        },
+        {
+          "title": "FOLLOWUP: Work begins at Glassyard Commons RV/tiny-house site in West Seattle (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/07/followup-work-begins-at-glassyard-commons-rv-tiny-house-site-in-west-seattle/"
         },
         {
           "title": "Mayor Katie Wilson: \"My Politics Haven't Changed\" (PubliCola)",
@@ -258,7 +270,7 @@
       "id": "spruce-street-village",
       "name": "Spruce Street Tiny House Village",
       "neighborhood": "Central District",
-      "address": "12th Ave and E Spruce St, on the Judge Patricia H. Clark Children and Family Justice Center campus",
+      "address": "14th Avenue and East Spruce Street (southeast corner of the Patricia H. Clark Children and Family Justice Center site)",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
         "shelter": 0,
@@ -269,18 +281,27 @@
       },
       "status": "announced",
       "program": "other",
-      "program_note": "County-funded. King County Executive Girmay Zahilay proposed $5M for it in his Sept. 21 budget update.",
+      "program_note": "The site is on King County-owned land and is funded by King County, as part of the county executive's goal of 500 housing and shelter units in 500 days. The sources reviewed do not describe it as part of the city's shelter acceleration effort.",
       "dates": {
         "announced": "2026-09-21",
         "opened": null,
         "closed": null,
-        "expected": "2027-06-30",
-        "expected_label": "first half of 2027"
+        "expected": "2027-09-22",
+        "expected_label": "summer 2027",
+        "construction": null
       },
-      "notes": "80 tiny houses, 30 reserved for families with children, on an unused corner of the county's Children and Family Justice Center campus. LIHI would run it with 24/7 staff and hopes to open in the first half of 2027. Funding depends on the King County budget.",
+      "notes": "LIHI says the village would cost $2.5 million to build and $1.5 million to operate for a partial year. As of Dec. 16, construction could begin in the first half of 2027 and finish sometime in the summer, if the project goes ahead. Earlier reports gave an opening of early 2027 or the first half of 2027. A coalition of more than 60 Little Saigon and Central District businesses opposes the village. LIHI and King County say the village would have a good neighbor agreement and a community advisory committee.",
       "sources": [
         {
-          "title": "LIHI to open 80 tiny homes on county-owned Central District site (Seattle DJC)",
+          "title": "Businesses in Little Saigon, Central District push back on proposed tiny house village (KING 5)",
+          "url": "https://www.king5.com/article/news/community/businesses-in-little-saigon-central-district-push-back-on-proposed-tiny-house-village/281-99e29e5a-ac1d-49e4-aaaf-2eda52879c8c"
+        },
+        {
+          "title": "King County's 2027 budget includes plans for a new $4M tiny house village in the Central District (Capitol Hill Seattle Blog)",
+          "url": "https://www.capitolhillseattle.com/2026/11/king-countys-2027-budget-includes-plans-for-a-new-4m-tiny-house-village-in-the-central-district/"
+        },
+        {
+          "title": "LIHI to open 80 tiny homes on county-owned Central District site (Daily Journal of Commerce)",
           "url": "https://www.djc.com/news/bu/12178304.html"
         },
         {
@@ -1478,6 +1499,38 @@
         {
           "title": "Seattle homelessness grew at slower rate than county, report finds (Seattle Times)",
           "url": "https://www.seattletimes.com/seattle-news/homeless/seattle-homelessness-grew-at-slower-rate-than-county-report-finds/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-glassyard-first-moveins",
+      "date": "2026-12-15",
+      "date_precision": "day",
+      "type": "site",
+      "site": "glassyard-commons",
+      "title": "First residents move into Glassyard Commons",
+      "short": "Glassyard move-ins",
+      "detail": "LIHI said three RVs had arrived and one tiny house was occupied by mid-afternoon on Dec. 15, two days before the Dec. 17 grand opening. The site has 72 RV spaces and 20 tiny houses. LIHI expects to add about three residents a day, three days a week.",
+      "sources": [
+        {
+          "title": "PHOTOS: See West Seattle's new tiny-home village and RV lot Glassyard Commons, two days before grand opening (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/photos-see-west-seattles-new-tiny-home-village-and-rv-lot-glassyard-commons-two-days-before-grand-opening/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-spruce-business-opposition",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "type": "site",
+      "site": "spruce-street-village",
+      "title": "Business coalition opposes Spruce Street Village; construction and opening timing updated",
+      "short": "Spruce St opposition",
+      "detail": "More than 60 businesses in Little Saigon and the Central District have formed a coalition against the 80-unit Spruce Street Tiny House Village. King County says it takes the concerns seriously. LIHI says construction could begin in the first half of 2027 and finish sometime in the summer.",
+      "sources": [
+        {
+          "title": "Businesses in Little Saigon, Central District push back on proposed tiny house village (KING 5)",
+          "url": "https://www.king5.com/article/news/community/businesses-in-little-saigon-central-district-push-back-on-proposed-tiny-house-village/281-99e29e5a-ac1d-49e4-aaaf-2eda52879c8c"
         }
       ]
     }
