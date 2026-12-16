@@ -313,7 +313,7 @@
     {
       "id": "westside-neighbors-shelter",
       "name": "Westside Neighbors Shelter",
-      "neighborhood": "West Seattle",
+      "neighborhood": "West Seattle (The Triangle)",
       "address": "3618 SW Alaska St",
       "operator": "Westside Neighbors Network, with staffing and operational guidance from SHARE/WHEEL",
       "units": {
@@ -325,7 +325,7 @@
       },
       "status": "open",
       "program": "other",
-      "program_note": "A nonprofit cold-weather shelter financed almost entirely through private donations. No city or mayor's-office program is cited as a source of funding.",
+      "program_note": "The shelter is financed almost entirely by private donations. No city initiative funding is stated.",
       "dates": {
         "announced": "2026-11-23",
         "opened": "2026-12-01",
@@ -333,8 +333,16 @@
         "expected": "2026-12-01",
         "construction": null
       },
-      "notes": "Reopened Dec. 1 at the West Seattle Veterans Center with 25 overnight guests, less than half its previous capacity. Hours are 7:30 p.m. to 7:30 a.m. It is intended as seasonal shelter through the end of March. Operators say they will assess how the reopening goes before deciding whether to add beds. Case management and a good neighbor agreement are part of the new operating plan.",
+      "notes": "Cold-weather overnight shelter in the American Legion Post 160 / West Seattle Veterans Center building, open 7:30 p.m. to 7:30 a.m. and scheduled to run through the end of March. It reopened Dec. 1 with 25 beds, less than half its previous capacity, and leaders said they would assess the reopening before adding beds. In a year-end appeal, the shelter says operating costs for January through March 2027 are $30,000 a month. It says it needs to raise $90,000 by the end of 2026 to secure funding for the 2027 winter. It also says it is planning up to 48 beds during declared severe weather in 2027.",
       "sources": [
+        {
+          "title": "West Seattle shelter reopens with fewer beds and new oversight following complaints (KOMO)",
+          "url": "https://komonews.com/news/project-seattle/west-seattle-shelter-reopens-with-fewer-beds-and-new-oversight-following-complaints-veterans-center-junction"
+        },
+        {
+          "title": "After operational changes, Westside Neighbors Shelter launches year-end fundraising, 2027 plan (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/after-operational-changes-westside-neighbors-shelter-launches-year-end-fundraising-2027-plan/"
+        },
         {
           "title": "West Seattle shelter reopens with fewer beds and new oversight following complaints - KOMO",
           "url": "https://komonews.com/news/local/west-seattle-shelter-reopens-with-fewer-beds-and-new-oversight-following-complaints-veterans-center-junction"
@@ -1531,6 +1539,41 @@
         {
           "title": "Businesses in Little Saigon, Central District push back on proposed tiny house village (KING 5)",
           "url": "https://www.king5.com/article/news/community/businesses-in-little-saigon-central-district-push-back-on-proposed-tiny-house-village/281-99e29e5a-ac1d-49e4-aaaf-2eda52879c8c"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-cal-anderson-removal-notice",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "type": "context",
+      "title": "City posts notice for Cal Anderson Park removal on Dec. 17",
+      "short": "Cal Anderson notice",
+      "detail": "The city posted notices that removal of encampments across Cal Anderson Park will begin Thursday, Dec. 17, at 9 a.m. A special advisor in the mayor's office wrote that everyone on the by-name list will get a meaningful offer of shelter that meets their needs. The city counts 30 people sleeping in the park. Offers include tiny homes at the new Cloverleaf Tiny House Village and other existing villages. City records show the last sweep at the park was Oct. 14, when no shelter referrals were accepted.",
+      "sources": [
+        {
+          "title": "Removal of 'transgender refugee' homeless camp at Seattle park expected to start Thursday (KOMO)",
+          "url": "https://komonews.com/news/local/removal-of-transgender-refugee-homeless-camp-at-seattle-park-expected-to-start-thursday-cal-anderson-homelessness-shelter-trump-safety-trans-lgbtq-sweep-tiny-homes-harrassment-tents-katie-wilson"
+        },
+        {
+          "title": "Cal Anderson Park encampment removal set for Thursday, city says shelter offers ready for 30 residents (Focal News)",
+          "url": "https://focalnews.org/seattle-wa/local/cal-anderson-park-encampment-removal-set-for-thursday-city-says-shelter-offers-ready-for-30-residents"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-westside-neighbors-funding-appeal",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "type": "context",
+      "site": "westside-neighbors-shelter",
+      "title": "Westside Neighbors Shelter seeks $90,000 to fund 2027 winter operations",
+      "short": "Westside funding appeal",
+      "detail": "The shelter says it must raise $90,000 by the end of 2026 to secure funding for January through March 2027. It puts operating costs at $30,000 a month. It says it is planning up to 48 beds during declared severe weather in 2027.",
+      "sources": [
+        {
+          "title": "After operational changes, Westside Neighbors Shelter launches year-end fundraising, 2027 plan (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/after-operational-changes-westside-neighbors-shelter-launches-year-end-fundraising-2027-plan/"
         }
       ]
     }
