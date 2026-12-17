@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -1574,6 +1574,30 @@
         {
           "title": "After operational changes, Westside Neighbors Shelter launches year-end fundraising, 2027 plan (West Seattle Blog)",
           "url": "https://westseattleblog.com/2026/12/after-operational-changes-westside-neighbors-shelter-launches-year-end-fundraising-2027-plan/"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-glassyard-grand-opening",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "type": "site",
+      "site": "glassyard-commons",
+      "title": "Glassyard Commons holds its grand opening",
+      "short": "Glassyard opens",
+      "detail": "LIHI held the grand opening of Glassyard Commons, an RV safe lot and tiny house village at 7201 2nd Ave SW in West Seattle, on Dec. 17. The site has 72 RV spaces and 20 tiny homes. Site tours began at 9:30 a.m. and speeches and a ribbon-cutting followed at 10:00 a.m. The mayor and at least three councilmembers were announced guests. First residents moved in on Dec. 15. On that day LIHI said three RVs had arrived and one tiny house was occupied. A trade-press report on opening day says the site has capacity for 150 people. Intake is by outreach referral. Under amendments sponsored by Councilmember Rob Saka, it prioritizes vehicle residents already living in West Seattle and South Park.",
+      "sources": [
+        {
+          "title": "LIHI opens Glassyard Commons in West Seattle (Seattle DJC)",
+          "url": "https://www.djc.com/news/bu/12179268.html"
+        },
+        {
+          "title": "PHOTOS: See West Seattle's new tiny-home village and RV lot Glassyard Commons, two days before grand opening (West Seattle Blog)",
+          "url": "https://westseattleblog.com/2026/12/photos-see-west-seattles-new-tiny-home-village-and-rv-lot-glassyard-commons-two-days-before-grand-opening/"
+        },
+        {
+          "title": "Glassyard Commons set to Open Dec. 17 in West Seattle, offering 72 RV spaces and 20 tiny homes (Westside Seattle)",
+          "url": "https://www.westsideseattle.com/robinson-papers/2026/12/14/glassyard-commons-set-open-dec-17-west-seattle-offering-72-rv-spaces-and"
         }
       ]
     }
