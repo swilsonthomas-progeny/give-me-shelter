@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "baseline_date": "2026-01-01",
   "sites": [
     {
@@ -182,8 +182,8 @@
     {
       "id": "glassyard-commons",
       "name": "Glassyard Commons",
-      "neighborhood": "Highland Park / southeast West Seattle",
-      "address": "7200 2nd Ave SW",
+      "neighborhood": "West Seattle",
+      "address": "7200 2nd Ave. SW",
       "operator": "Low Income Housing Institute (LIHI)",
       "units": {
         "shelter": 0,
@@ -193,17 +193,33 @@
         "rv": 72
       },
       "status": "open",
-      "program": "other",
-      "program_note": "LIHI operates the site on state transportation department land under a city Human Services Department contract of about $3.3 million a year. The sources reviewed do not say it is part of the shelter acceleration effort.",
+      "program": "initiative",
+      "program_note": "The mayor's office and the Human Services Department say Glassyard Commons is part of Mayor Wilson's shelter accelerator plan announced in September.",
       "dates": {
         "announced": "2026-01-27",
-        "opened": "2026-12-15",
+        "opened": "2026-12-17",
         "closed": null,
         "expected": "2026-12-17",
         "construction": "2026-07-28"
       },
-      "notes": "First residents moved in on Dec. 15: three RVs had arrived and one tiny house was occupied that afternoon. LIHI says it expects to add about three residents a day, three days a week. The official grand opening and ribbon-cutting is Dec. 17 at 10 a.m., with tours at 9:30 a.m.; the mayor is expected to attend. The site was first targeted for before the June World Cup matches, then for mid-November. It is expected to serve about 140 people. LIHI said priority goes to vehicle residents from District 1 (West Seattle, South Park, part of south downtown). Staffing includes three case managers, one senior operations manager, one operations manager, and two shelter monitors per shift.",
+      "notes": "Opened Dec. 17, 2026 with 72 RV spaces and 20 tiny houses, 92 placements in total. The city describes it as the first site under the shelter action plan built to take RVs. It sits on a 3.9-acre site leased from the Washington State Department of Transportation. The Human Services Department will spend $3.3 million a year on it. All placements come through referrals from city outreach and contracted vehicle outreach providers. Residents whose RVs are no longer habitable can move into tiny houses. The city and LIHI say residents who move on to housing agree to give up their RVs for decommissioning. Councilmember Saka's office says part of the space is reserved for people living in vehicles in District 1. LIHI says it hopes to open a second RV safe lot; the city has budgeted for one.",
       "sources": [
+        {
+          "title": "Glassyard Commons opening gives people living in RVs a safe option with access to services (Seattle Human Services)",
+          "url": "https://humaninterests.seattle.gov/2026/12/17/glassyard-commons-opening-gives-people-living-in-rvs-a-safe-option-with-access-to-services/"
+        },
+        {
+          "title": "Mayor Wilson Celebrates Opening of Glassyard Commons to Support Unsheltered Residents",
+          "url": "http://wilson.seattle.gov/2026/12/17/mayor-wilson-celebrates-opening-of-glassyard-commons-to-support-unsheltered-residents/"
+        },
+        {
+          "title": "Glassyard Commons opens in West Seattle after months of delays (FOX 13)",
+          "url": "https://www.fox13seattle.com/news/glassyard-commons-opens-west-seattle"
+        },
+        {
+          "title": "'We've got the momentum': Seattle opens new RV safe lot and tiny house village in West Seattle (KING 5)",
+          "url": "https://www.yahoo.com/news/us/articles/weve-got-momentum-seattle-opens-024507533.html"
+        },
         {
           "title": "PHOTOS: See West Seattle's new tiny-home village and RV lot Glassyard Commons, two days before grand opening (West Seattle Blog)",
           "url": "https://westseattleblog.com/2026/12/photos-see-west-seattles-new-tiny-home-village-and-rv-lot-glassyard-commons-two-days-before-grand-opening/"
@@ -1598,6 +1614,44 @@
         {
           "title": "Glassyard Commons set to Open Dec. 17 in West Seattle, offering 72 RV spaces and 20 tiny homes (Westside Seattle)",
           "url": "https://www.westsideseattle.com/robinson-papers/2026/12/14/glassyard-commons-set-open-dec-17-west-seattle-offering-72-rv-spaces-and"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-cal-anderson-cleared",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "type": "context",
+      "title": "City crews clear remaining encampments at Cal Anderson Park",
+      "short": "Cal Anderson cleared",
+      "detail": "City crews removed the remaining encampments at Cal Anderson Park on Dec. 17, about a dozen campsites, ending the pause the mayor ordered earlier this month. The city said all 30 people on its by-name list would get an offer of shelter, including tiny houses at Cloverleaf Village and other tiny house villages. The city will publish a site journal showing how many people were offered shelter and how many accepted. The previous removal, on Oct. 14, recorded zero accepted shelter referrals.",
+      "sources": [
+        {
+          "title": "'Transgender refugee' encampments at Cal Anderson Park cleared after mayor's 2-week pause (KOMO)",
+          "url": "https://komonews.com/news/local/transgender-refugee-encampments-at-cal-anderson-park-cleared-after-mayors-2-week-pause-katie-wilson-seattle-trans-lgbtq-homeless-tnts-rvs-shelter-resources-public-playground-community-outreach"
+        },
+        {
+          "title": "Removal of 'transgender refugee' homeless camp at Seattle park expected to start Thursday (KOMO)",
+          "url": "https://komonews.com/news/local/removal-of-transgender-refugee-homeless-camp-at-seattle-park-expected-to-start-thursday-cal-anderson-homelessness-shelter-trump-safety-trans-lgbtq-sweep-tiny-homes-harrassment-tents-katie-wilson"
+        }
+      ]
+    },
+    {
+      "id": "e-2026-good-neighbor-overhaul-report",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "type": "policy",
+      "title": "Council committee reviews proposal to replace Good Neighbor Agreements",
+      "short": "Good Neighbor overhaul",
+      "detail": "A City Council committee was scheduled to hear a report proposing that citywide Neighborhood Engagement and Mitigation Plans replace Good Neighbor Agreements for shelter, behavioral health and supportive housing sites. The report found that Good Neighbor Agreements often work as unfunded mandates on providers. Seattle's current Good Neighbor Agreement requirement, passed in May 2026, covers new or expanded city-funded transitional encampments with more than 100 residents. No legislation has been introduced.",
+      "sources": [
+        {
+          "title": "Report urges overhaul of 'Good Neighbor' agreements as Seattle prepares for Broadway Crisis Center, new shelters (CHS)",
+          "url": "https://www.capitolhillseattle.com/2026/12/report-urges-overhaul-of-good-neighbor-agreements-as-seattle-prepares-for-broadway-crisis-center-new-shelters/"
+        },
+        {
+          "title": "Seattle leaders want a strong Good Neighbor Agreement for Broadway crisis center (CHS)",
+          "url": "https://www.capitolhillseattle.com/2026/12/seattle-leaders-want-a-strong-good-neighbor-agreement-for-broadway-crisis-center-an-e-madison-update-shows-their-limits/"
         }
       ]
     }
